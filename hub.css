@@ -200,7 +200,7 @@ p>.in:first-child{margin-left:0!important}.p6 .shot{display:none}
 .chart text.b{font-weight:800;font-size:20px}.fact .q+p{font-size:16px}
 
 /* 재활 체계도: 회복 = 트랙 색, 재활 = 앱의 재활 색(#16324f). 사진을 쓰지 않는다(12/31 대표님 「체계가 꾸려져 있는 색깔로」) */
-.board,.reh{--navy:#16324f}.board{color:var(--ink)}.sys .ask{padding-bottom:30px}.board h3{font:400 31px/1.3 var(--serif);letter-spacing:-.03em}
+.board,.reh,.whole{--navy:#16324f}.board{color:var(--ink)}.sys .ask{padding-bottom:30px}.board h3{font:400 31px/1.3 var(--serif);letter-spacing:-.03em}
 .s1{background:#e8cbbd;padding:30px 24px 10px}.s1 p{font-weight:600}.stairs{display:block;width:100%;margin-top:4px}.stairs rect{fill:#a8705d}.stairs .r{fill:var(--navy)}.stairs text{font:800 20px Pretendard,sans-serif;fill:var(--ink)}.stairs .l{font-size:16px;font-weight:600}.stairs .e{text-anchor:end}.stairs .go{fill:#16324f;font-weight:800}
 .gate{background:#fff;padding:26px 24px 28px;border:solid var(--navy);border-width:0 0 0}.gate h3{font-size:25px}.gate ul{list-style:none;margin-top:12px;display:grid;gap:8px}.gate li{position:relative;padding-left:36px;font-weight:700;font-size:19px}.gate li:before{content:"";position:absolute;left:0;top:4px;width:24px;height:24px;background:var(--navy);clip-path:polygon(8% 52%,22% 38%,40% 56%,78% 14%,92% 28%,40% 84%)}
 .s2{background:var(--navy);color:#fff;padding:32px 24px 34px}.s2 .hd p{color:#c9d6e2}.pair2{display:grid;grid-template-columns:1fr 1fr;margin-top:22px}.pair2>div+div{border-left:1px solid #5b7690;padding-left:16px}.pair2>div:first-child{padding-right:14px}.pair2 h4{font-size:24px;font-weight:800;letter-spacing:-.03em}.pair2 p{font-size:16px;color:#c9d6e2}.board ol{list-style:none;counter-reset:p}.pair2 ol{margin-top:14px}.one1 li{counter-increment:p;display:grid;grid-template-columns:34px 1fr;font-size:19px;font-weight:600;line-height:1.5;padding:14px 0;border-top:1px solid #38536d}.one1 li:first-child{border:0}.one1 li:before{content:counter(p);font-weight:800;font-size:22px;line-height:1.3;color:#e8b9a4}.one1 .s2{padding:14px 24px}.pair2 li{counter-increment:p;font-size:17px;line-height:1.5;padding:12px 0;border-top:1px solid #38536d}.pair2 li:before{content:counter(p);display:block;font-weight:800;font-size:20px;color:#e8b9a4;line-height:1.2}
@@ -212,3 +212,15 @@ p>.in:first-child{margin-left:0!important}.p6 .shot{display:none}
  .sys{padding-top:20px}.sys .track.go1{grid-template-columns:1fr 1fr}.reh .step>.w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.cen{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.kv{padding-right:max(24px,calc((100vw - 1072px)/2))}.kv p{padding:14px 0 0}.p1 .track li:last-child{grid-column:auto}
 }
 @media(min-width:900px){.reh .gate{margin:0}.one1 .s2{padding:20px 44px}.one1 ol{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}.one1 li:nth-child(2){border:0}.s1{padding-bottom:14px}}
+
+/* 디스크의 시작과 끝: 고르지 않고 이어 읽는 한 장. 위 전체 그림의 색이 아래 단계의 바탕색이다 */
+.whole .intro{padding-top:98px;padding-bottom:0}.intro p{margin-top:14px;color:var(--soft)}
+.road{list-style:none;margin:30px -24px 0}.road li{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:center;min-height:62px;padding:10px 24px}.road b{font-size:23px;font-weight:800}.road span{font-weight:700;font-size:18px;line-height:1.4}.road em{font-style:normal;font-size:16px;opacity:.86;white-space:nowrap}
+.c1{background:#f4f3ef}.c2{background:#dfe5e2}.c3{background:#fff}.c4{background:#e8cbbd}.c5{background:#16324f;color:#fff}.c6{background:#d5e3d6}
+.road .c3{background:repeating-linear-gradient(135deg,#fff 0 9px,#efeeea 9px 18px)}
+.leg{padding:58px 0 60px}.leg .w{display:grid;gap:30px}.leg h2{display:grid;grid-template-columns:38px 1fr;font-size:clamp(28px,7.4vw,40px)}.leg h2 b{font:800 1em/1.38 Pretendard,sans-serif;color:#8a4a37}.leg.c5 h2 b{color:#e8b9a4}
+.leg p{margin-top:16px;max-width:34em}.leg .q{font-size:24px;margin-top:20px}.leg.c5 .in{text-decoration-color:#e8b9a4}
+.now{background:#fff;padding:20px 22px}.now h3{font-size:20px}.now p{margin-top:6px}
+.turn{display:block;width:100%;max-width:440px;margin:0 auto}.turn text{font:700 18px Pretendard,sans-serif;text-anchor:middle;fill:var(--ink)}
+.leg .stairs text{font-size:20px}.leg .stairs .l{font-size:16px}
+@media(min-width:900px){.whole .intro{display:grid;grid-template-columns:4fr 5fr;gap:72px;align-items:center;padding-top:140px;padding-bottom:90px}.road{margin:0}.road li{min-height:70px}.road span{font-size:21px}.leg{padding:96px 0}.leg .w{grid-template-columns:5fr 4fr;gap:80px;align-items:center}.leg.solo .w{grid-template-columns:1fr}.leg h2{grid-template-columns:52px 1fr}.leg p,.leg .q{margin-left:52px}.now p{margin-left:0}.fin .ask{padding-top:96px}.fin .track a{max-width:560px}}
