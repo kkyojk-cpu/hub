@@ -193,3 +193,11 @@ p>.in:first-child{margin-left:0!important}.p6 .shot{display:none}
 }
 .fact+.many{margin-top:76px}
 .many .track.go{padding-top:52px;padding-bottom:0}
+
+/* 12/31 대표님 「좋은 데이터로 전환 · 재활까지 연계 · 확실하게 보필」 */
+.res{padding-top:84px}.res .w>div>p{margin-top:12px;color:var(--soft)}.two1 .chart{margin-top:26px}.track.go1{padding-top:30px}
+.along{padding-top:20px}.along ol{list-style:none}.along li+li{margin-top:46px}.along li img{width:100%;height:250px;object-fit:cover;object-position:50% 62%}.along li>div{padding:20px 24px 0}.along h3{font:400 27px/1.4 var(--serif);letter-spacing:-.03em}.along li p{margin-top:8px;color:var(--soft)}
+.along .app{padding-top:4px}.along .app img{width:calc(100% - 48px);max-width:360px;height:auto;margin:0 auto;border:1px solid #c9cfcb;box-shadow:0 12px 28px rgba(24,36,32,.1)}
+.got .step p+p{margin-top:-10px}
+@media(min-width:900px){.two1{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.res{padding-top:120px}.along ol{max-width:1120px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.along li+li{margin-top:0}.along li img,.along .app img{width:100%;max-width:none;height:380px;object-fit:cover}.along .app img{object-position:50% 0}.along .app{padding-top:0}.along li>div{padding:22px 0 0}.track.go1{padding-top:44px}.track.go1 a{max-width:560px}.got .step p+p{margin-top:10px}}
+.slope path.top{stroke:var(--ink);stroke-width:4.5;opacity:1}.chart .d text.b{font-weight:800;font-size:19px;fill:var(--ink)}
