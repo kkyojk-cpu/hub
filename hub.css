@@ -181,7 +181,6 @@ p>.in:first-child{margin-left:0!important}.p6 .shot{display:none}
 .fact{padding-top:76px}.fact .two{display:grid;gap:26px}.fact .two>div>p{margin-top:12px;color:var(--soft)}.fact .track.go{padding-top:40px}
 .loop{width:100%;max-width:440px;display:block;margin:0 auto}.loop .n text{font:800 25px Pretendard,sans-serif;text-anchor:middle;fill:var(--ink)}.loop .c{font:400 21px var(--serif);text-anchor:middle;fill:var(--ink)}
 .how{padding:0;margin-top:20px;list-style:none;counter-reset:h}.how li{counter-increment:h;padding:11px 0 11px 34px;position:relative;color:var(--soft)}.how li:before{content:counter(h);position:absolute;left:0;top:9px;font-size:22px;font-weight:800;color:#8a4a37}.how b{display:block;color:var(--ink);font-size:19px}
-.slope path{fill:none;stroke:#a8705d;stroke-width:3;stroke-linecap:round;opacity:.85}.slope path.u{stroke:#9aa5a0}
 .share{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.share i{height:64px;background:#e6d2c8}.share .g{background:#a8705d}
 .reach{list-style:none}.reach li{display:flex;align-items:center;gap:12px;padding:7px 0}.reach b{width:2.6em;font-size:20px}.reach span{flex:0 0 calc(var(--p)*.78);min-width:5.2em;background:#deb7a4;padding:9px 12px;font-weight:700}
 .rank{list-style:none;counter-reset:r}.rank li{counter-increment:r;font-family:var(--said);font-size:23px;line-height:1.4;padding:12px 0;border-bottom:1px solid #c9cfcb}.rank li:before{content:counter(r);display:inline-block;width:1.5em;color:#8a4a37}
@@ -200,4 +199,4 @@ p>.in:first-child{margin-left:0!important}.p6 .shot{display:none}
 .along .app{padding-top:4px}.along .app img{width:calc(100% - 48px);max-width:360px;height:auto;margin:0 auto;border:1px solid #c9cfcb;box-shadow:0 12px 28px rgba(24,36,32,.1)}
 .got .step p+p{margin-top:-10px}
 @media(min-width:900px){.two1{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.res{padding-top:120px}.along ol{max-width:1120px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.along li+li{margin-top:0}.along li img,.along .app img{width:100%;max-width:none;height:380px;object-fit:cover}.along .app img{object-position:50% 0}.along .app{padding-top:0}.along li>div{padding:22px 0 0}.track.go1{padding-top:44px}.track.go1 a{max-width:560px}.got .step p+p{margin-top:10px}}
-.slope path.top{stroke:var(--ink);stroke-width:4.5;opacity:1}.chart .d text.b{font-weight:800;font-size:19px;fill:var(--ink)}
+.chart text.b{font-weight:800;font-size:20px}.fact .q+p{font-size:16px}
