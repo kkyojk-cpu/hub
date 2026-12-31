@@ -160,3 +160,36 @@ p>.in:first-child{margin-left:0!important}.p6 .shot{display:none}
 @media(min-width:900px){.p6 .shot{display:block}.mp .top{max-width:1400px}}
 @media(min-width:900px) and (max-width:1599px){.dot{font-size:15px;padding:4px 9px}}
 @media(min-width:900px){.p4 .shot,.p6 .shot{height:240px}}
+
+/* 12/31 대표님 체험 뒤: 회복 사례는 맥락을 다 보여 준다 · 프로그램은 실물 화면 · 회복 데이터 되살림 */
+.view h2,.many h2,.fact h2,.got h2{font-size:clamp(28px,7.4vw,40px)}
+.ba{width:100%;border-collapse:collapse;align-self:start}.ba th,.ba td{text-align:left;vertical-align:top;padding:13px 10px 13px 0;border-bottom:1px solid #c9cfcb;line-height:1.5}.ba thead th{font-size:16px;font-weight:600;color:var(--soft);padding-top:0}.ba tbody th{width:4.6em;font-weight:600;color:var(--soft)}.ba td:nth-child(2){width:38%;color:var(--soft)}.ba td:nth-child(3){font-weight:700}
+.case .flow{padding-top:64px}.run{margin-top:18px}.chart .h{font-weight:600;font-size:15px;fill:#4d5853}.chart .m{text-anchor:middle}.chart .e{text-anchor:end}.chart .r rect{fill:#c48c78}.chart text{font-size:16px}.chart figcaption{margin-top:8px}
+.case .sub{padding-top:64px}.steps{list-style:none;margin-top:8px}.steps li{padding:26px 0;border-bottom:1px solid #c9cfcb}
+.when{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}.when b{font:400 28px/1.3 var(--serif);letter-spacing:-.03em}.when span{font-weight:700;color:#8a4a37}
+.q{font-family:var(--said);font-size:21px;line-height:1.65;letter-spacing:-.02em;margin-top:12px}.q:before{content:"“"}.q:after{content:"”"}.q cite{display:none}
+.many .q:after{content:none}.many .q cite{display:block;font:400 16px/1.6 Pretendard,sans-serif;letter-spacing:0;color:var(--soft);margin-top:4px}.many .q:before{content:none}
+.rep{margin-top:14px;padding:16px 18px;background:#e9f1ec}.rep b{font-size:16px}.rep p{margin-top:2px}
+.note{font-size:16px;color:var(--soft);margin-top:20px;max-width:44em}.note+.note{margin-top:8px}
+.many{padding:76px 0 80px;background:#f4f3ef}.many h3{font-size:19px;margin-top:40px}.many h3+.q{margin-top:10px}.many .q+.q{margin-top:22px}.many .say{margin-top:12px;color:var(--soft)}
+.pick+.many,.case+.many{margin-top:56px}
+.got{padding-top:76px}.got>.w>p{margin-top:12px;color:var(--soft)}.got h3{font:400 25px/1.45 var(--serif);letter-spacing:-.03em}.step{margin-top:44px}.got .step p{margin:10px 0 22px;color:var(--soft)}
+.view .got .step{height:auto;margin-left:0;margin-right:0;background:none}
+.got img{width:100%;max-width:360px;margin:0 auto;border:1px solid #c9cfcb;box-shadow:0 12px 28px rgba(24,36,32,.1)}.got img.fade{-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent);border-bottom:0}
+.also{padding-top:52px}.also p{margin-top:8px}
+.dhead{padding-top:98px}.dhead .say{margin-top:16px;max-width:32em;color:var(--soft)}
+.fact{padding-top:76px}.fact .two{display:grid;gap:26px}.fact .two>div>p{margin-top:12px;color:var(--soft)}.fact .track.go{padding-top:40px}
+.loop{width:100%;max-width:440px;display:block;margin:0 auto}.loop .n text{font:800 25px Pretendard,sans-serif;text-anchor:middle;fill:var(--ink)}.loop .c{font:400 21px var(--serif);text-anchor:middle;fill:var(--ink)}
+.how{padding:0;margin-top:20px;list-style:none;counter-reset:h}.how li{counter-increment:h;padding:11px 0 11px 34px;position:relative;color:var(--soft)}.how li:before{content:counter(h);position:absolute;left:0;top:9px;font-size:22px;font-weight:800;color:#8a4a37}.how b{display:block;color:var(--ink);font-size:19px}
+.slope path{fill:none;stroke:#a8705d;stroke-width:3;stroke-linecap:round;opacity:.85}.slope path.u{stroke:#9aa5a0}
+.share{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.share i{height:64px;background:#e6d2c8}.share .g{background:#a8705d}
+.reach{list-style:none}.reach li{display:flex;align-items:center;gap:12px;padding:7px 0}.reach b{width:2.6em;font-size:20px}.reach span{flex:0 0 calc(var(--p)*.78);min-width:5.2em;background:#deb7a4;padding:9px 12px;font-weight:700}
+.rank{list-style:none;counter-reset:r}.rank li{counter-increment:r;font-family:var(--said);font-size:23px;line-height:1.4;padding:12px 0;border-bottom:1px solid #c9cfcb}.rank li:before{content:counter(r);display:inline-block;width:1.5em;color:#8a4a37}
+@media(min-width:900px){
+ .ba{align-self:center}.case .flow{grid-template-columns:1fr;padding-top:100px}.case .flow>div{display:grid;grid-template-columns:2fr 3fr;gap:64px;align-items:center}.case .sub{padding-top:100px}
+ .steps li{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:32px 0}.when{display:block;margin:0}.when b{display:block;font-size:34px}.steps li>div>p{max-width:36em}.q{font-size:25px;max-width:28em}.rep{max-width:40em}
+ .many{padding:110px 0}.got{padding-top:110px}.step>.w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.step{margin-top:72px}.step.flip img{order:-1}.got h3{font-size:31px}.got .step p{margin-bottom:0}
+ .dhead{padding-top:150px}.fact{padding-top:120px}.fact .two{grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+}
+.fact+.many{margin-top:76px}
+.many .track.go{padding-top:52px;padding-bottom:0}
